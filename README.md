@@ -6,6 +6,6 @@ Open index.html locally or enable GitHub Pages. No dependencies. Demo loads imme
 Repository: cutbridge-shot-continuity
 Description: Private visual continuity review for consecutive video shots.
 Topics: filmmaking, video-editing, shot-continuity, ai-filmmaking, browser-tool, privacy-first
-Create repo, upload these files to main, Settings → Pages → Deploy from a branch → main → / (root) → Save. Intended address (not live): https://razzu03.github.io/cutbridge-shot-continuity/
+Create repo, upload these files to main, Settings → Pages → Deploy from a branch → main → / (root) → Save. Live app: https://razzu03.github.io/cutbridge-shot-continuity/
 ## License
 MIT, Abdul Razak.
